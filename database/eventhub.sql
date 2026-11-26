@@ -41,6 +41,7 @@ CREATE TABLE registrations (
   FOREIGN KEY (event_id) REFERENCES events(id) ON DELETE CASCADE
 );
 
+<<<<<<< HEAD
 -- Final 15 events populated (4 main events + 11 additional events) after testing CRUD and updating database
 IINSERT INTO events (title, description, category, event_date, start_time, location, image, seats) VALUES
 ('AI & Future Tech Summit', 'Talks, workshops and networking about artificial intelligence and emerging technologies.', 'Tech', '2026-12-12', '10:00:00', 'Main Hall', 'images/events/ai-summit.jpg', 120),
@@ -58,3 +59,13 @@ IINSERT INTO events (title, description, category, event_date, start_time, locat
 ('Mental Wellness Workshop', 'Techniques for managing exam stress, time balance, and healthy study habits.', 'Health', '2027-01-24', '11:00:00', 'Conference Room', 'images/events/placeholder.svg', 60),
 ('First Aid & Safety Training', 'Basic emergency response skills and campus safety awareness session.', 'Health', '2027-01-28', '09:30:00', 'Medical Center Hall', 'images/events/placeholder.svg', 50),
 ('Data Analytics with Python', 'Hands-on introduction to data cleaning, visualization, and basic insights.', 'Tech', '2027-02-02', '13:30:00', 'Lab 1', 'images/events/placeholder.svg', 45);
+=======
+-- ---------------------------------------------------------------------
+-- TEMPORARY test rows (Dana: replace with the final 15+ records)
+-- ---------------------------------------------------------------------
+INSERT INTO events (title, description, category, event_date, start_time, location, image, seats) VALUES
+('AI & Future Tech Summit', 'Talks, workshops and networking about artificial intelligence.', 'Tech', '2026-12-12', '09:00:00', 'Main Hall', 'images/events/placeholder.svg', 120),
+('Startup Pitch Day', 'Student teams pitch their startup ideas to a panel of judges.', 'Business', '2026-12-18', '10:00:00', 'Hall B', 'images/events/placeholder.svg', 80),
+('UX Design Workshop', 'Hands-on workshop about user research and wireframes.', 'Design', '2026-12-22', '11:00:00', 'Lab 3', 'images/events/placeholder.svg', 30),
+('Healthy Campus Day', 'Health checks, sports activities and nutrition tips.', 'Health', '2027-01-05', '08:30:00', 'Courtyard', 'images/events/placeholder.svg', 200);
+>>>>>>> 5406151c1f4bcbe1094dcb7dadf795b3f588d9fc
