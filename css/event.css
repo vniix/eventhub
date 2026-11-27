@@ -1,0 +1,182 @@
+/* css/event.css — styles for event.php and schedule.php
+   Owner: Lama (لمى) */
+
+/* Breadcrumb */
+.breadcrumb {
+    color: #5B6170;
+    margin-bottom: 20px;
+}
+
+/* Image + details card side by side (Grid) */
+.event-details-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 32px;
+    align-items: start;
+}
+
+/* Event image + filter and transform effects */
+.event-image {
+    width: 100%;
+    max-height: 360px;
+    object-fit: cover;
+    border-radius: 14px;
+    filter: grayscale(40%);
+    transition: filter 0.4s ease, transform 0.4s ease;
+}
+
+.event-image:hover {
+    filter: grayscale(0%);
+    transform: scale(1.02);
+}
+
+/* Details card */
+.event-details-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E3E1DA;
+    border-radius: 14px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.event-details-card h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+/* Date / Time / Location / Seats boxes */
+.info-boxes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.info-box {
+    background-color: #F7F6F2;
+    border: 1px solid #E3E1DA;
+    border-radius: 8px;
+    padding: 10px 12px;
+}
+
+/* Buttons row (Flexbox) */
+.event-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* Hidden description (shown by details.js) */
+.more-details {
+    display: none;
+    background-color: #FFFFFF;
+    border: 1px solid #E3E1DA;
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-top: 24px;
+    line-height: 1.7;
+}
+
+/* Lists + video in 3 columns */
+.event-extra {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.3fr;
+    gap: 28px;
+    margin-top: 32px;
+}
+
+.event-extra h2 {
+    font-size: 1.3rem;
+}
+
+.event-benefits li,
+.event-steps li {
+    margin-bottom: 8px;
+    transition: transform 0.3s ease;
+}
+
+.event-benefits li:hover,
+.event-steps li:hover {
+    transform: translateX(5px);
+}
+
+.event-video {
+    width: 100%;
+    border-radius: 10px;
+    background-color: #1F2430;
+}
+
+/* Register button */
+.register-event-btn {
+    display: inline-block;
+    background-color: #FCA311;
+    color: #14213D;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.register-event-btn:hover {
+    background-color: #E89400;
+    color: #14213D;
+    transform: translateY(-3px);
+}
+
+/* Schedule page */
+.schedule-section {
+    margin-bottom: 40px;
+}
+
+.schedule-section h2 {
+    margin-bottom: 14px;
+}
+
+#scheduleNote {
+    color: #5B6170;
+    font-size: 0.95rem;
+    margin-top: 10px;
+}
+
+/* Tablet Responsive Design */
+@media screen and (max-width: 768px) {
+    .event-details-grid,
+    .event-extra {
+        grid-template-columns: 1fr;
+    }
+
+    .event-details-card {
+        padding: 18px;
+    }
+
+    .event-image {
+        max-height: 280px;
+    }
+}
+
+/* Mobile Responsive Design */
+@media screen and (max-width: 480px) {
+    .event-details-card {
+        padding: 12px;
+    }
+
+    .event-image {
+        max-height: 200px;
+    }
+
+    .info-boxes {
+        grid-template-columns: 1fr;
+    }
+
+    .register-event-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .event-benefits,
+    .event-steps {
+        padding-left: 20px;
+    }
+}
